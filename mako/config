@@ -1,0 +1,30 @@
+font=Hack 12
+background-color=#000000
+text-color=#ffffff
+border-color=#ffffff
+border-size=1
+border-radius=0
+padding=12
+margin=10
+width=350
+height=120
+default-timeout=5000
+ignore-timeout=0
+progress-color=over #ffffff
+group-by=app-name
+
+[urgency=low]
+background-color=#000000
+text-color=#888888
+border-color=#888888
+
+[urgency=normal]
+background-color=#000000
+text-color=#ffffff
+border-color=#ffffff
+
+[urgency=high]
+background-color=#ffffff
+text-color=#000000
+border-color=#ffffff
+default-timeout=0
