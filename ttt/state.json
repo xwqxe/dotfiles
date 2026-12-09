@@ -1,0 +1,17 @@
+{
+  "sidebarWidth": 30,
+  "panelHeight": 18,
+  "panelWidth": 60,
+  "recentFolders": [
+    "/home/user/games/diablo/Diablo II Resurrected Infernal Edition/game/prefix/drive_c/users/steamuser/AppData/Roaming/GSE Saves/settings",
+    "/home/user/workspace/test",
+    "/home/user/.config/sway",
+    "/home/user",
+    "/home/user/workspace/hello"
+  ],
+  "recentCommands": [
+    "plugin.showPanel",
+    "plugin.install",
+    "plugin.list"
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "lsp-go",
+    "displayName": "Go Language Server",
+    "repo": "https://github.com/eugenioenko/ttt-plugins",
+    "path": "lsp-go",
+    "version": "0.1.0",
+    "enabled": true,
+    "permissions": {
+      "network.http": false,
+      "settings": true,
+      "settings_keys": [
+        "lsp.*"
+      ]
+    },
+    "grantsVersion": 2
+  },
+  {
+    "name": "lsp-c",
+    "displayName": "C/C++ Language Server",
+    "repo": "https://github.com/eugenioenko/ttt-plugins",
+    "path": "lsp-c",
+    "version": "0.1.0",
+    "enabled": true,
+    "permissions": {
+      "network.http": false,
+      "settings": true,
+      "settings_keys": [
+        "lsp.*"
+      ]
+    },
+    "grantsVersion": 2
+  }
+]
